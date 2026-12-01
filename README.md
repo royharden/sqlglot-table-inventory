@@ -3,7 +3,7 @@
 This command-line utility reads one restricted SQLite SELECT from standard input
 and reports the physical table names as compact JSON. It checks the complete
 token stream and checks that SQLGlot's parsed statement has the same shape.
-It uses no database and executes no SQL.
+It performs syntax-only inspection in memory.
 
 The utility accepts ASCII input up to 2,048 bytes, one SELECT, and at most ten
 joins with equality conditions. It supports qualified column names and explicit
@@ -12,7 +12,7 @@ the supported grammar return a fixed error and exit status 2.
 
 ## Run the example
 
-Use Python 3.11. Install SQLGlot from the exact source revision used by this study.
+Use Python 3.10 or later. Install SQLGlot from the exact source revision used by this study.
 
 ```sh
 python -m venv .venv
